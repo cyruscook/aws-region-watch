@@ -206,7 +206,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "af-south-1",
       "network": {
-        "ipv4PrefixCount": 139,
+        "ipv4PrefixCount": 140,
         "ipv6PrefixCount": 113,
         "networkBorderGroups": [
           "af-south-1",
@@ -529,7 +529,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -945,7 +945,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ap-east-1",
       "network": {
-        "ipv4PrefixCount": 159,
+        "ipv4PrefixCount": 160,
         "ipv6PrefixCount": 103,
         "networkBorderGroups": [
           "ap-east-1"
@@ -1249,7 +1249,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -1880,7 +1880,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -2254,7 +2254,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ap-northeast-1",
       "network": {
-        "ipv4PrefixCount": 428,
+        "ipv4PrefixCount": 429,
         "ipv6PrefixCount": 214,
         "networkBorderGroups": [
           "ap-northeast-1",
@@ -2632,7 +2632,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -3140,7 +3140,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ap-northeast-2",
       "network": {
-        "ipv4PrefixCount": 262,
+        "ipv4PrefixCount": 263,
         "ipv6PrefixCount": 166,
         "networkBorderGroups": [
           "ap-northeast-2",
@@ -3499,7 +3499,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -3982,7 +3982,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ap-northeast-3",
       "network": {
-        "ipv4PrefixCount": 162,
+        "ipv4PrefixCount": 163,
         "ipv6PrefixCount": 124,
         "networkBorderGroups": [
           "ap-northeast-3"
@@ -4297,7 +4297,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -4701,7 +4701,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ap-south-1",
       "network": {
-        "ipv4PrefixCount": 305,
+        "ipv4PrefixCount": 306,
         "ipv6PrefixCount": 161,
         "networkBorderGroups": [
           "ap-south-1",
@@ -5071,7 +5071,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -5555,7 +5555,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ap-south-2",
       "network": {
-        "ipv4PrefixCount": 99,
+        "ipv4PrefixCount": 100,
         "ipv6PrefixCount": 104,
         "networkBorderGroups": [
           "ap-south-2"
@@ -5850,7 +5850,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -6234,7 +6234,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ap-southeast-1",
       "network": {
-        "ipv4PrefixCount": 416,
+        "ipv4PrefixCount": 417,
         "ipv6PrefixCount": 278,
         "networkBorderGroups": [
           "ap-southeast-1",
@@ -6619,7 +6619,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -7110,7 +7110,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ap-southeast-2",
       "network": {
-        "ipv4PrefixCount": 332,
+        "ipv4PrefixCount": 333,
         "ipv6PrefixCount": 190,
         "networkBorderGroups": [
           "ap-southeast-2",
@@ -7491,7 +7491,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -7995,7 +7995,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ap-southeast-3",
       "network": {
-        "ipv4PrefixCount": 115,
+        "ipv4PrefixCount": 114,
         "ipv6PrefixCount": 96,
         "networkBorderGroups": [
           "ap-southeast-3"
@@ -8276,7 +8276,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -8664,7 +8664,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ap-southeast-4",
       "network": {
-        "ipv4PrefixCount": 90,
+        "ipv4PrefixCount": 91,
         "ipv6PrefixCount": 97,
         "networkBorderGroups": [
           "ap-southeast-4"
@@ -8957,7 +8957,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -9333,7 +9333,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ap-southeast-5",
       "network": {
-        "ipv4PrefixCount": 88,
+        "ipv4PrefixCount": 89,
         "ipv6PrefixCount": 91,
         "networkBorderGroups": [
           "ap-southeast-5"
@@ -9637,7 +9637,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -10049,7 +10049,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ap-southeast-6",
       "network": {
-        "ipv4PrefixCount": 62,
+        "ipv4PrefixCount": 63,
         "ipv6PrefixCount": 84,
         "networkBorderGroups": [
           "ap-southeast-6"
@@ -10306,7 +10306,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -10654,7 +10654,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ap-southeast-7",
       "network": {
-        "ipv4PrefixCount": 69,
+        "ipv4PrefixCount": 70,
         "ipv6PrefixCount": 92,
         "networkBorderGroups": [
           "ap-southeast-7"
@@ -10903,7 +10903,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -11287,7 +11287,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ca-central-1",
       "network": {
-        "ipv4PrefixCount": 207,
+        "ipv4PrefixCount": 208,
         "ipv6PrefixCount": 219,
         "networkBorderGroups": [
           "ca-central-1"
@@ -11652,7 +11652,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -12402,7 +12402,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -12964,7 +12964,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "eu-central-1",
       "network": {
-        "ipv4PrefixCount": 581,
+        "ipv4PrefixCount": 582,
         "ipv6PrefixCount": 405,
         "networkBorderGroups": [
           "eu-central-1",
@@ -13351,7 +13351,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -13859,7 +13859,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "eu-central-2",
       "network": {
-        "ipv4PrefixCount": 83,
+        "ipv4PrefixCount": 84,
         "ipv6PrefixCount": 88,
         "networkBorderGroups": [
           "eu-central-2"
@@ -14138,7 +14138,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -14588,7 +14588,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "eu-north-1",
       "network": {
-        "ipv4PrefixCount": 211,
+        "ipv4PrefixCount": 212,
         "ipv6PrefixCount": 192,
         "networkBorderGroups": [
           "eu-north-1",
@@ -14939,7 +14939,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -15387,7 +15387,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "eu-south-1",
       "network": {
-        "ipv4PrefixCount": 222,
+        "ipv4PrefixCount": 223,
         "ipv6PrefixCount": 114,
         "networkBorderGroups": [
           "eu-south-1"
@@ -15702,7 +15702,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -16110,7 +16110,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "eu-south-2",
       "network": {
-        "ipv4PrefixCount": 147,
+        "ipv4PrefixCount": 148,
         "ipv6PrefixCount": 118,
         "networkBorderGroups": [
           "eu-south-2"
@@ -16407,7 +16407,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -16831,7 +16831,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "eu-west-1",
       "network": {
-        "ipv4PrefixCount": 535,
+        "ipv4PrefixCount": 536,
         "ipv6PrefixCount": 224,
         "networkBorderGroups": [
           "eu-west-1"
@@ -16873,7 +16873,7 @@
       },
       "partition": "aws",
       "regionLongName": "Europe (Ireland)",
-      "serviceCount": 192,
+      "serviceCount": 193,
       "services": [
         {
           "name": "AD Connector",
@@ -16974,6 +16974,10 @@
         {
           "name": "AWS Config",
           "url": "https://aws.amazon.com/config/"
+        },
+        {
+          "name": "AWS Context",
+          "url": "https://aws.amazon.com/data/context/"
         },
         {
           "name": "AWS Control Tower",
@@ -17213,7 +17217,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -17713,7 +17717,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "eu-west-2",
       "network": {
-        "ipv4PrefixCount": 406,
+        "ipv4PrefixCount": 407,
         "ipv6PrefixCount": 163,
         "networkBorderGroups": [
           "eu-west-2",
@@ -18083,7 +18087,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -18591,7 +18595,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "eu-west-3",
       "network": {
-        "ipv4PrefixCount": 213,
+        "ipv4PrefixCount": 214,
         "ipv6PrefixCount": 137,
         "networkBorderGroups": [
           "eu-west-3"
@@ -18948,7 +18952,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -19596,7 +19600,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -19940,7 +19944,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "il-central-1",
       "network": {
-        "ipv4PrefixCount": 91,
+        "ipv4PrefixCount": 92,
         "ipv6PrefixCount": 95,
         "networkBorderGroups": [
           "il-central-1"
@@ -20221,7 +20225,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -20934,7 +20938,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -21625,7 +21629,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -22284,7 +22288,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -22660,7 +22664,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "sa-east-1",
       "network": {
-        "ipv4PrefixCount": 298,
+        "ipv4PrefixCount": 299,
         "ipv6PrefixCount": 179,
         "networkBorderGroups": [
           "sa-east-1"
@@ -23006,7 +23010,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -23517,7 +23521,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "us-east-1",
       "network": {
-        "ipv4PrefixCount": 1511,
+        "ipv4PrefixCount": 1512,
         "ipv6PrefixCount": 625,
         "networkBorderGroups": [
           "us-east-1",
@@ -23596,7 +23600,7 @@
       },
       "partition": "aws",
       "regionLongName": "US East (N. Virginia)",
-      "serviceCount": 200,
+      "serviceCount": 201,
       "services": [
         {
           "name": "AD Connector",
@@ -23697,6 +23701,10 @@
         {
           "name": "AWS Config",
           "url": "https://aws.amazon.com/config/"
+        },
+        {
+          "name": "AWS Context",
+          "url": "https://aws.amazon.com/data/context/"
         },
         {
           "name": "AWS Control Tower",
@@ -23940,7 +23948,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -24850,7 +24858,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -25617,7 +25625,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -26326,7 +26334,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -27232,7 +27240,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "us-west-1",
       "network": {
-        "ipv4PrefixCount": 572,
+        "ipv4PrefixCount": 573,
         "ipv6PrefixCount": 175,
         "networkBorderGroups": [
           "us-west-1"
@@ -27558,7 +27566,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -27994,7 +28002,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "us-west-2",
       "network": {
-        "ipv4PrefixCount": 672,
+        "ipv4PrefixCount": 673,
         "ipv6PrefixCount": 697,
         "networkBorderGroups": [
           "us-west-2",
@@ -28055,7 +28063,7 @@
       },
       "partition": "aws",
       "regionLongName": "US West (Oregon)",
-      "serviceCount": 195,
+      "serviceCount": 196,
       "services": [
         {
           "name": "AD Connector",
@@ -28156,6 +28164,10 @@
         {
           "name": "AWS Config",
           "url": "https://aws.amazon.com/config/"
+        },
+        {
+          "name": "AWS Context",
+          "url": "https://aws.amazon.com/data/context/"
         },
         {
           "name": "AWS Control Tower",
@@ -28395,7 +28407,7 @@
         },
         {
           "name": "AWS Systems Manager",
-          "url": "https://aws.amazon.com/systems-manager/"
+          "url": "https://aws.amazon.com/systems-manager"
         },
         {
           "name": "AWS Transfer Family",
@@ -28851,7 +28863,7 @@
       "websiteDomainDualstack": "aws.com"
     }
   },
-  "retrievedAt": "2026-12-02T02:32:17Z",
+  "retrievedAt": "2026-12-03T07:23:00Z",
   "schemaVersion": 1,
   "sources": [
     {
@@ -28872,10 +28884,10 @@
       "version": "20251113063700"
     },
     {
-      "createdAt": "2026-12-01-23-07-05",
+      "createdAt": "2026-12-03-00-37-05",
       "kind": "aws-ip-ranges",
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
-      "version": "1796166425"
+      "version": "1796258225"
     }
   ]
 }
