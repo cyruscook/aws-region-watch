@@ -19390,7 +19390,7 @@
       "developmentDomain": "aws-dev.amazonaws-eusc.eu",
       "id": "eusc-de-east-1",
       "network": {
-        "ipv4PrefixCount": 93,
+        "ipv4PrefixCount": 94,
         "ipv6PrefixCount": 88,
         "networkBorderGroups": [
           "eusc-de-east-1"
@@ -23422,7 +23422,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "sa-west-1",
       "network": {
-        "ipv4PrefixCount": 50,
+        "ipv4PrefixCount": 52,
         "ipv6PrefixCount": 74,
         "networkBorderGroups": [
           "sa-west-1"
@@ -23522,7 +23522,7 @@
       "id": "us-east-1",
       "network": {
         "ipv4PrefixCount": 1512,
-        "ipv6PrefixCount": 629,
+        "ipv6PrefixCount": 631,
         "networkBorderGroups": [
           "us-east-1",
           "us-east-1-abe-1",
@@ -28867,7 +28867,7 @@
       "websiteDomainDualstack": "aws.com"
     }
   },
-  "retrievedAt": "2026-12-04T07:56:28Z",
+  "retrievedAt": "2026-12-04T20:51:36Z",
   "schemaVersion": 1,
   "sources": [
     {
@@ -28888,10 +28888,10 @@
       "version": "20251113063700"
     },
     {
-      "createdAt": "2026-12-03-22-17-05",
+      "createdAt": "2026-12-04-14-27-05",
       "kind": "aws-ip-ranges",
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
-      "version": "1796336225"
+      "version": "1796394425"
     }
   ]
 }
