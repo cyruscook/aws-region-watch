@@ -7995,7 +7995,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ap-southeast-3",
       "network": {
-        "ipv4PrefixCount": 114,
+        "ipv4PrefixCount": 115,
         "ipv6PrefixCount": 96,
         "networkBorderGroups": [
           "ap-southeast-3"
@@ -23522,7 +23522,7 @@
       "id": "us-east-1",
       "network": {
         "ipv4PrefixCount": 1512,
-        "ipv6PrefixCount": 625,
+        "ipv6PrefixCount": 629,
         "networkBorderGroups": [
           "us-east-1",
           "us-east-1-abe-1",
@@ -23600,7 +23600,7 @@
       },
       "partition": "aws",
       "regionLongName": "US East (N. Virginia)",
-      "serviceCount": 201,
+      "serviceCount": 202,
       "services": [
         {
           "name": "AD Connector",
@@ -24405,6 +24405,10 @@
         {
           "name": "Service Quotas",
           "url": "https://docs.aws.amazon.com/servicequotas/latest/userguide/intro.html"
+        },
+        {
+          "name": "Web Answer on Amazon Bedrock AgentCore",
+          "url": "https://aws.amazon.com/bedrock/grounding/web-answer/"
         }
       ],
       "status": "GA",
@@ -28002,7 +28006,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "us-west-2",
       "network": {
-        "ipv4PrefixCount": 673,
+        "ipv4PrefixCount": 685,
         "ipv6PrefixCount": 697,
         "networkBorderGroups": [
           "us-west-2",
@@ -28863,7 +28867,7 @@
       "websiteDomainDualstack": "aws.com"
     }
   },
-  "retrievedAt": "2026-12-03T07:23:00Z",
+  "retrievedAt": "2026-12-04T07:56:28Z",
   "schemaVersion": 1,
   "sources": [
     {
@@ -28884,10 +28888,10 @@
       "version": "20251113063700"
     },
     {
-      "createdAt": "2026-12-03-00-37-05",
+      "createdAt": "2026-12-03-22-17-05",
       "kind": "aws-ip-ranges",
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
-      "version": "1796258225"
+      "version": "1796336225"
     }
   ]
 }
