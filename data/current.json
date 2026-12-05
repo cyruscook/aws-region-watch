@@ -2300,7 +2300,7 @@
       },
       "partition": "aws",
       "regionLongName": "Asia Pacific (Tokyo)",
-      "serviceCount": 192,
+      "serviceCount": 193,
       "services": [
         {
           "name": "AD Connector",
@@ -2633,6 +2633,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -3183,7 +3187,7 @@
       },
       "partition": "aws",
       "regionLongName": "Asia Pacific (Seoul)",
-      "serviceCount": 184,
+      "serviceCount": 185,
       "services": [
         {
           "name": "AD Connector",
@@ -3500,6 +3504,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -4021,7 +4029,7 @@
       },
       "partition": "aws",
       "regionLongName": "Asia Pacific (Osaka)",
-      "serviceCount": 152,
+      "serviceCount": 153,
       "services": [
         {
           "name": "AD Connector",
@@ -4298,6 +4306,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -4747,7 +4759,7 @@
       },
       "partition": "aws",
       "regionLongName": "Asia Pacific (Mumbai)",
-      "serviceCount": 184,
+      "serviceCount": 185,
       "services": [
         {
           "name": "AD Connector",
@@ -5072,6 +5084,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -6283,7 +6299,7 @@
       },
       "partition": "aws",
       "regionLongName": "Asia Pacific (Singapore)",
-      "serviceCount": 191,
+      "serviceCount": 192,
       "services": [
         {
           "name": "AD Connector",
@@ -6620,6 +6636,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -7155,7 +7175,7 @@
       },
       "partition": "aws",
       "regionLongName": "Asia Pacific (Sydney)",
-      "serviceCount": 192,
+      "serviceCount": 193,
       "services": [
         {
           "name": "AD Connector",
@@ -7492,6 +7512,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -11328,7 +11352,7 @@
       },
       "partition": "aws",
       "regionLongName": "Canada (Central)",
-      "serviceCount": 187,
+      "serviceCount": 188,
       "services": [
         {
           "name": "AD Connector",
@@ -11653,6 +11677,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -13015,7 +13043,7 @@
       },
       "partition": "aws",
       "regionLongName": "Europe (Frankfurt)",
-      "serviceCount": 193,
+      "serviceCount": 194,
       "services": [
         {
           "name": "AD Connector",
@@ -13352,6 +13380,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -14627,7 +14659,7 @@
       },
       "partition": "aws",
       "regionLongName": "Europe (Stockholm)",
-      "serviceCount": 172,
+      "serviceCount": 173,
       "services": [
         {
           "name": "AD Connector",
@@ -14940,6 +14972,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -16873,7 +16909,7 @@
       },
       "partition": "aws",
       "regionLongName": "Europe (Ireland)",
-      "serviceCount": 193,
+      "serviceCount": 194,
       "services": [
         {
           "name": "AD Connector",
@@ -17218,6 +17254,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -17759,7 +17799,7 @@
       },
       "partition": "aws",
       "regionLongName": "Europe (London)",
-      "serviceCount": 191,
+      "serviceCount": 192,
       "services": [
         {
           "name": "AD Connector",
@@ -18088,6 +18128,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -18636,7 +18680,7 @@
       },
       "partition": "aws",
       "regionLongName": "Europe (Paris)",
-      "serviceCount": 174,
+      "serviceCount": 175,
       "services": [
         {
           "name": "AD Connector",
@@ -18953,6 +18997,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -19390,7 +19438,7 @@
       "developmentDomain": "aws-dev.amazonaws-eusc.eu",
       "id": "eusc-de-east-1",
       "network": {
-        "ipv4PrefixCount": 94,
+        "ipv4PrefixCount": 96,
         "ipv6PrefixCount": 88,
         "networkBorderGroups": [
           "eusc-de-east-1"
@@ -22706,7 +22754,7 @@
       },
       "partition": "aws",
       "regionLongName": "South America (Sao Paulo)",
-      "serviceCount": 172,
+      "serviceCount": 173,
       "services": [
         {
           "name": "AD Connector",
@@ -23011,6 +23059,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -23600,7 +23652,7 @@
       },
       "partition": "aws",
       "regionLongName": "US East (N. Virginia)",
-      "serviceCount": 202,
+      "serviceCount": 203,
       "services": [
         {
           "name": "AD Connector",
@@ -23949,6 +24001,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -24522,7 +24578,7 @@
       },
       "partition": "aws",
       "regionLongName": "US East (Ohio)",
-      "serviceCount": 189,
+      "serviceCount": 190,
       "services": [
         {
           "name": "AD Connector",
@@ -24863,6 +24919,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -27151,7 +27211,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "us-south-1",
       "network": {
-        "ipv4PrefixCount": 66,
+        "ipv4PrefixCount": 67,
         "ipv6PrefixCount": 94,
         "networkBorderGroups": [
           "us-south-1"
@@ -27282,7 +27342,7 @@
       },
       "partition": "aws",
       "regionLongName": "US West (N. California)",
-      "serviceCount": 162,
+      "serviceCount": 163,
       "services": [
         {
           "name": "AD Connector",
@@ -27571,6 +27631,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -28006,7 +28070,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "us-west-2",
       "network": {
-        "ipv4PrefixCount": 685,
+        "ipv4PrefixCount": 687,
         "ipv6PrefixCount": 697,
         "networkBorderGroups": [
           "us-west-2",
@@ -28067,7 +28131,7 @@
       },
       "partition": "aws",
       "regionLongName": "US West (Oregon)",
-      "serviceCount": 196,
+      "serviceCount": 197,
       "services": [
         {
           "name": "AD Connector",
@@ -28412,6 +28476,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -28867,7 +28935,7 @@
       "websiteDomainDualstack": "aws.com"
     }
   },
-  "retrievedAt": "2026-12-04T20:51:36Z",
+  "retrievedAt": "2026-12-05T07:47:59Z",
   "schemaVersion": 1,
   "sources": [
     {
@@ -28888,10 +28956,10 @@
       "version": "20251113063700"
     },
     {
-      "createdAt": "2026-12-04-14-27-05",
+      "createdAt": "2026-12-05-05-03-13",
       "kind": "aws-ip-ranges",
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
-      "version": "1796394425"
+      "version": "1796446993"
     }
   ]
 }

@@ -4,11 +4,27 @@
   "changed": true,
   "changedPartitions": [],
   "changedRegions": [
+    "ap-northeast-1",
+    "ap-northeast-2",
+    "ap-northeast-3",
+    "ap-south-1",
+    "ap-southeast-1",
+    "ap-southeast-2",
+    "ca-central-1",
+    "eu-central-1",
+    "eu-north-1",
+    "eu-west-1",
+    "eu-west-2",
+    "eu-west-3",
     "eusc-de-east-1",
-    "sa-west-1",
-    "us-east-1"
+    "sa-east-1",
+    "us-east-1",
+    "us-east-2",
+    "us-south-1",
+    "us-west-1",
+    "us-west-2"
   ],
   "removedPartitions": [],
   "removedRegions": [],
-  "retrievedAt": "2026-12-04T20:51:36Z"
+  "retrievedAt": "2026-12-05T07:47:59Z"
 }
