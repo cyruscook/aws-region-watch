@@ -19468,7 +19468,7 @@
       },
       "partition": "aws-eusc",
       "regionLongName": "AWS European Sovereign Cloud (Germany)",
-      "serviceCount": 113,
+      "serviceCount": 114,
       "services": [
         {
           "name": "AD Connector",
@@ -19613,6 +19613,10 @@
         {
           "name": "AWS Resource Access Manager (RAM)",
           "url": "https://aws.amazon.com/ram/"
+        },
+        {
+          "name": "AWS Resource Explorer",
+          "url": "https://aws.amazon.com/resourceexplorer/"
         },
         {
           "name": "AWS Resource Groups",
@@ -23573,8 +23577,8 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "us-east-1",
       "network": {
-        "ipv4PrefixCount": 1512,
-        "ipv6PrefixCount": 631,
+        "ipv4PrefixCount": 1516,
+        "ipv6PrefixCount": 637,
         "networkBorderGroups": [
           "us-east-1",
           "us-east-1-abe-1",
@@ -28935,7 +28939,7 @@
       "websiteDomainDualstack": "aws.com"
     }
   },
-  "retrievedAt": "2026-12-05T07:47:59Z",
+  "retrievedAt": "2026-12-07T08:14:24Z",
   "schemaVersion": 1,
   "sources": [
     {
@@ -28956,10 +28960,10 @@
       "version": "20251113063700"
     },
     {
-      "createdAt": "2026-12-05-05-03-13",
+      "createdAt": "2026-12-07-04-27-05",
       "kind": "aws-ip-ranges",
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
-      "version": "1796446993"
+      "version": "1796617625"
     }
   ]
 }
