@@ -8019,7 +8019,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ap-southeast-3",
       "network": {
-        "ipv4PrefixCount": 115,
+        "ipv4PrefixCount": 117,
         "ipv6PrefixCount": 96,
         "networkBorderGroups": [
           "ap-southeast-3"
@@ -12176,7 +12176,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ca-west-1",
       "network": {
-        "ipv4PrefixCount": 72,
+        "ipv4PrefixCount": 73,
         "ipv6PrefixCount": 94,
         "networkBorderGroups": [
           "ca-west-1"
@@ -19438,7 +19438,7 @@
       "developmentDomain": "aws-dev.amazonaws-eusc.eu",
       "id": "eusc-de-east-1",
       "network": {
-        "ipv4PrefixCount": 96,
+        "ipv4PrefixCount": 95,
         "ipv6PrefixCount": 88,
         "networkBorderGroups": [
           "eusc-de-east-1"
@@ -19468,7 +19468,7 @@
       },
       "partition": "aws-eusc",
       "regionLongName": "AWS European Sovereign Cloud (Germany)",
-      "serviceCount": 114,
+      "serviceCount": 113,
       "services": [
         {
           "name": "AD Connector",
@@ -19613,10 +19613,6 @@
         {
           "name": "AWS Resource Access Manager (RAM)",
           "url": "https://aws.amazon.com/ram/"
-        },
-        {
-          "name": "AWS Resource Explorer",
-          "url": "https://aws.amazon.com/resourceexplorer/"
         },
         {
           "name": "AWS Resource Groups",
@@ -23577,7 +23573,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "us-east-1",
       "network": {
-        "ipv4PrefixCount": 1516,
+        "ipv4PrefixCount": 1519,
         "ipv6PrefixCount": 637,
         "networkBorderGroups": [
           "us-east-1",
@@ -28075,7 +28071,7 @@
       "id": "us-west-2",
       "network": {
         "ipv4PrefixCount": 687,
-        "ipv6PrefixCount": 697,
+        "ipv6PrefixCount": 699,
         "networkBorderGroups": [
           "us-west-2",
           "us-west-2-den-1",
@@ -28939,7 +28935,7 @@
       "websiteDomainDualstack": "aws.com"
     }
   },
-  "retrievedAt": "2026-12-07T08:14:24Z",
+  "retrievedAt": "2026-12-08T02:01:08Z",
   "schemaVersion": 1,
   "sources": [
     {
@@ -28960,10 +28956,10 @@
       "version": "20251113063700"
     },
     {
-      "createdAt": "2026-12-07-04-27-05",
+      "createdAt": "2026-12-07-23-07-05",
       "kind": "aws-ip-ranges",
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
-      "version": "1796617625"
+      "version": "1796684825"
     }
   ]
 }
