@@ -12800,7 +12800,7 @@
       "developmentDomain": "aws-dev.amazonaws.cn",
       "id": "cn-north-1",
       "network": {
-        "ipv4PrefixCount": 142,
+        "ipv4PrefixCount": 140,
         "ipv6PrefixCount": 84,
         "networkBorderGroups": [
           "cn-north-1"
@@ -19438,7 +19438,7 @@
       "developmentDomain": "aws-dev.amazonaws-eusc.eu",
       "id": "eusc-de-east-1",
       "network": {
-        "ipv4PrefixCount": 95,
+        "ipv4PrefixCount": 97,
         "ipv6PrefixCount": 88,
         "networkBorderGroups": [
           "eusc-de-east-1"
@@ -23508,6 +23508,309 @@
       },
       "partition": "aws",
       "regionLongName": "South America (Chile)",
+      "serviceCount": 75,
+      "services": [
+        {
+          "name": "AWS AppConfig",
+          "url": "https://aws.amazon.com/systems-manager/features/appconfig/"
+        },
+        {
+          "name": "AWS Application Auto Scaling",
+          "url": "https://aws.amazon.com/autoscaling/"
+        },
+        {
+          "name": "AWS Backup",
+          "url": "https://aws.amazon.com/backup/"
+        },
+        {
+          "name": "AWS Batch",
+          "url": "https://aws.amazon.com/batch/"
+        },
+        {
+          "name": "AWS Certificate Manager (ACM)",
+          "url": "https://aws.amazon.com/certificate-manager/"
+        },
+        {
+          "name": "AWS Cloud Map",
+          "url": "https://aws.amazon.com/cloud-map/"
+        },
+        {
+          "name": "AWS CloudFormation",
+          "url": "https://aws.amazon.com/cloudformation/"
+        },
+        {
+          "name": "AWS CloudTrail",
+          "url": "https://aws.amazon.com/cloudtrail/"
+        },
+        {
+          "name": "AWS CodeDeploy",
+          "url": "https://aws.amazon.com/codedeploy/"
+        },
+        {
+          "name": "AWS Config",
+          "url": "https://aws.amazon.com/config/"
+        },
+        {
+          "name": "AWS DataSync",
+          "url": "https://aws.amazon.com/datasync"
+        },
+        {
+          "name": "AWS Database Migration Service (AWS DMS)",
+          "url": "https://aws.amazon.com/dms/"
+        },
+        {
+          "name": "AWS Direct Connect",
+          "url": "https://aws.amazon.com/directconnect/"
+        },
+        {
+          "name": "AWS Identity and Access Management (IAM)",
+          "url": "https://aws.amazon.com/iam"
+        },
+        {
+          "name": "AWS Identity and Access Management (IAM) Access Analyzer",
+          "url": "https://aws.amazon.com/iam/access-analyzer/"
+        },
+        {
+          "name": "AWS Key Management Service (KMS)",
+          "url": "https://aws.amazon.com/kms/"
+        },
+        {
+          "name": "AWS Lambda",
+          "url": "https://aws.amazon.com/lambda/"
+        },
+        {
+          "name": "AWS Organizations",
+          "url": "https://aws.amazon.com/organizations"
+        },
+        {
+          "name": "AWS Private Certificate Authority",
+          "url": "https://aws.amazon.com/private-ca/"
+        },
+        {
+          "name": "AWS PrivateLink",
+          "url": "https://aws.amazon.com/privatelink/"
+        },
+        {
+          "name": "AWS Resource Access Manager (RAM)",
+          "url": "https://aws.amazon.com/ram/"
+        },
+        {
+          "name": "AWS Resource Explorer",
+          "url": "https://aws.amazon.com/resourceexplorer/"
+        },
+        {
+          "name": "AWS Resource Groups",
+          "url": "https://docs.aws.amazon.com/ARG/index.html"
+        },
+        {
+          "name": "AWS Secrets Manager",
+          "url": "https://aws.amazon.com/secrets-manager/"
+        },
+        {
+          "name": "AWS Security Token Service (STS)",
+          "url": "https://aws.amazon.com/iam/"
+        },
+        {
+          "name": "AWS Shield",
+          "url": "https://aws.amazon.com/shield/"
+        },
+        {
+          "name": "AWS Step Functions",
+          "url": "https://aws.amazon.com/step-functions/"
+        },
+        {
+          "name": "AWS Storage Gateway",
+          "url": "https://aws.amazon.com/storagegateway/"
+        },
+        {
+          "name": "AWS Systems Manager",
+          "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Transit Gateway",
+          "url": "https://aws.amazon.com/transit-gateway/"
+        },
+        {
+          "name": "AWS VPN",
+          "url": "https://aws.amazon.com/vpn/"
+        },
+        {
+          "name": "AWS X-Ray",
+          "url": "https://aws.amazon.com/xray/"
+        },
+        {
+          "name": "Amazon API Gateway",
+          "url": "https://aws.amazon.com/api-gateway/"
+        },
+        {
+          "name": "Amazon Application Recovery Controller",
+          "url": "https://aws.amazon.com/application-recovery-controller/"
+        },
+        {
+          "name": "Amazon Aurora",
+          "url": "https://aws.amazon.com/rds/aurora/"
+        },
+        {
+          "name": "Amazon Aurora MySQL",
+          "url": "https://aws.amazon.com/rds/aurora/"
+        },
+        {
+          "name": "Amazon Aurora PostgreSQL",
+          "url": "https://aws.amazon.com/rds/aurora/"
+        },
+        {
+          "name": "Amazon CloudFront",
+          "url": "https://aws.amazon.com/cloudfront/"
+        },
+        {
+          "name": "Amazon CloudWatch",
+          "url": "https://aws.amazon.com/cloudwatch/"
+        },
+        {
+          "name": "Amazon CloudWatch Logs",
+          "url": "https://aws.amazon.com/cloudwatch/"
+        },
+        {
+          "name": "Amazon DynamoDB",
+          "url": "https://aws.amazon.com/dynamodb/"
+        },
+        {
+          "name": "Amazon EC2 Auto Scaling",
+          "url": "https://aws.amazon.com/ec2/autoscaling/"
+        },
+        {
+          "name": "Amazon EC2 Image Builder",
+          "url": "https://aws.amazon.com/image-builder/"
+        },
+        {
+          "name": "Amazon ElastiCache",
+          "url": "https://aws.amazon.com/elasticache/"
+        },
+        {
+          "name": "Amazon Elastic Block Store (EBS)",
+          "url": "https://aws.amazon.com/ebs/"
+        },
+        {
+          "name": "Amazon Elastic Compute Cloud (EC2)",
+          "url": "https://aws.amazon.com/ec2/"
+        },
+        {
+          "name": "Amazon Elastic Container Registry (ECR)",
+          "url": "https://aws.amazon.com/ecr/"
+        },
+        {
+          "name": "Amazon Elastic Container Service (ECS)",
+          "url": "https://aws.amazon.com/ecs/"
+        },
+        {
+          "name": "Amazon Elastic File System (EFS)",
+          "url": "https://aws.amazon.com/efs/"
+        },
+        {
+          "name": "Amazon Elastic Kubernetes Service (EKS)",
+          "url": "https://aws.amazon.com/eks"
+        },
+        {
+          "name": "Amazon Elastic MapReduce (EMR)",
+          "url": "https://aws.amazon.com/emr/"
+        },
+        {
+          "name": "Amazon EventBridge",
+          "url": "https://aws.amazon.com/eventbridge/"
+        },
+        {
+          "name": "Amazon Kinesis Data Streams",
+          "url": "https://aws.amazon.com/kinesis/streams/"
+        },
+        {
+          "name": "Amazon OpenSearch Service",
+          "url": "https://aws.amazon.com/opensearch-service/"
+        },
+        {
+          "name": "Amazon RDS for Db2",
+          "url": "https://aws.amazon.com/rds/db2/"
+        },
+        {
+          "name": "Amazon RDS for MariaDB",
+          "url": "https://aws.amazon.com/rds/mariadb/"
+        },
+        {
+          "name": "Amazon RDS for MySQL",
+          "url": "https://aws.amazon.com/rds/mysql/"
+        },
+        {
+          "name": "Amazon RDS for Oracle",
+          "url": "https://aws.amazon.com/rds/oracle/"
+        },
+        {
+          "name": "Amazon RDS for PostgreSQL",
+          "url": "https://aws.amazon.com/rds/postgresql/"
+        },
+        {
+          "name": "Amazon RDS for SQL Server",
+          "url": "https://aws.amazon.com/rds/sqlserver/"
+        },
+        {
+          "name": "Amazon Redshift",
+          "url": "https://aws.amazon.com/redshift/"
+        },
+        {
+          "name": "Amazon Relational Database Service (RDS)",
+          "url": "https://aws.amazon.com/rds/"
+        },
+        {
+          "name": "Amazon Route 53",
+          "url": "https://aws.amazon.com/route53/"
+        },
+        {
+          "name": "Amazon Route 53 Private DNS",
+          "url": "http://aws.amazon.com/route53/"
+        },
+        {
+          "name": "Amazon Route 53 Public DNS",
+          "url": "https://aws.amazon.com/route53/"
+        },
+        {
+          "name": "Amazon Simple Notification Service (SNS)",
+          "url": "https://aws.amazon.com/sns/"
+        },
+        {
+          "name": "Amazon Simple Queue Service (SQS)",
+          "url": "https://aws.amazon.com/sqs/"
+        },
+        {
+          "name": "Amazon Simple Storage Service (S3)",
+          "url": "https://aws.amazon.com/s3/"
+        },
+        {
+          "name": "Amazon Simple Workflow Service (SWF)",
+          "url": "https://aws.amazon.com/swf/"
+        },
+        {
+          "name": "Amazon Virtual Private Cloud (VPC)",
+          "url": "https://aws.amazon.com/vpc/"
+        },
+        {
+          "name": "Elastic Load Balancing (ELB)",
+          "url": "https://aws.amazon.com/elasticloadbalancing/"
+        },
+        {
+          "name": "NAT Gateway",
+          "url": "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html"
+        },
+        {
+          "name": "Route 53 Resolver Endpoints",
+          "url": "https://aws.amazon.com/route53/resolver/"
+        },
+        {
+          "name": "Route53 EC2 DNS",
+          "url": "https://aws.amazon.com/route53/"
+        },
+        {
+          "name": "Service Quotas",
+          "url": "https://docs.aws.amazon.com/servicequotas/latest/userguide/intro.html"
+        }
+      ],
       "status": "BUILD",
       "upsDualStackEndpoints": {
         "preprod": "sa-west-1.awsc-integ.aws.com/p/pref/1",
@@ -23582,7 +23885,7 @@
       "id": "us-east-1",
       "network": {
         "ipv4PrefixCount": 1521,
-        "ipv6PrefixCount": 640,
+        "ipv6PrefixCount": 642,
         "networkBorderGroups": [
           "us-east-1",
           "us-east-1-abe-1",
@@ -28944,7 +29247,7 @@
       "websiteDomainDualstack": "aws.com"
     }
   },
-  "retrievedAt": "2026-12-10T03:03:23Z",
+  "retrievedAt": "2026-12-10T22:46:22Z",
   "schemaVersion": 1,
   "sources": [
     {
@@ -28965,10 +29268,10 @@
       "version": "20251113063700"
     },
     {
-      "createdAt": "2026-12-10-00-17-05",
+      "createdAt": "2026-12-10-19-07-05",
       "kind": "aws-ip-ranges",
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
-      "version": "1796861825"
+      "version": "1796929625"
     }
   ]
 }
