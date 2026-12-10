@@ -1,0 +1,15 @@
+{
+  "addedPartitions": [],
+  "addedRegions": [],
+  "changed": true,
+  "changedPartitions": [],
+  "changedRegions": [
+    "ap-southeast-2",
+    "ap-southeast-4",
+    "us-east-2",
+    "us-south-1"
+  ],
+  "removedPartitions": [],
+  "removedRegions": [],
+  "retrievedAt": "2026-12-10T03:03:23Z"
+}
