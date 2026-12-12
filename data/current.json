@@ -4713,7 +4713,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ap-south-1",
       "network": {
-        "ipv4PrefixCount": 326,
+        "ipv4PrefixCount": 327,
         "ipv6PrefixCount": 161,
         "networkBorderGroups": [
           "ap-south-1",
@@ -8688,7 +8688,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ap-southeast-4",
       "network": {
-        "ipv4PrefixCount": 93,
+        "ipv4PrefixCount": 94,
         "ipv6PrefixCount": 99,
         "networkBorderGroups": [
           "ap-southeast-4"
@@ -23508,7 +23508,7 @@
       },
       "partition": "aws",
       "regionLongName": "South America (Chile)",
-      "serviceCount": 75,
+      "serviceCount": 77,
       "services": [
         {
           "name": "AWS AppConfig",
@@ -23561,6 +23561,14 @@
         {
           "name": "AWS Direct Connect",
           "url": "https://aws.amazon.com/directconnect/"
+        },
+        {
+          "name": "AWS Elastic Disaster Recovery (DRS)",
+          "url": "https://aws.amazon.com/disaster-recovery/"
+        },
+        {
+          "name": "AWS Global Accelerator",
+          "url": "https://aws.amazon.com/global-accelerator"
         },
         {
           "name": "AWS Identity and Access Management (IAM)",
@@ -29247,7 +29255,7 @@
       "websiteDomainDualstack": "aws.com"
     }
   },
-  "retrievedAt": "2026-12-11T15:08:02Z",
+  "retrievedAt": "2026-12-12T09:35:43Z",
   "schemaVersion": 1,
   "sources": [
     {
@@ -29268,10 +29276,10 @@
       "version": "20251113063700"
     },
     {
-      "createdAt": "2026-12-11-11-37-05",
+      "createdAt": "2026-12-12-07-17-05",
       "kind": "aws-ip-ranges",
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
-      "version": "1796989025"
+      "version": "1797059825"
     }
   ]
 }
