@@ -5571,7 +5571,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ap-south-2",
       "network": {
-        "ipv4PrefixCount": 100,
+        "ipv4PrefixCount": 101,
         "ipv6PrefixCount": 104,
         "networkBorderGroups": [
           "ap-south-2"
@@ -8019,7 +8019,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ap-southeast-3",
       "network": {
-        "ipv4PrefixCount": 117,
+        "ipv4PrefixCount": 115,
         "ipv6PrefixCount": 96,
         "networkBorderGroups": [
           "ap-southeast-3"
@@ -12992,8 +12992,8 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "eu-central-1",
       "network": {
-        "ipv4PrefixCount": 582,
-        "ipv6PrefixCount": 405,
+        "ipv4PrefixCount": 585,
+        "ipv6PrefixCount": 406,
         "networkBorderGroups": [
           "eu-central-1",
           "eu-central-1-ath-1",
@@ -16867,8 +16867,8 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "eu-west-1",
       "network": {
-        "ipv4PrefixCount": 536,
-        "ipv6PrefixCount": 224,
+        "ipv4PrefixCount": 543,
+        "ipv6PrefixCount": 225,
         "networkBorderGroups": [
           "eu-west-1"
         ],
@@ -20000,7 +20000,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "il-central-1",
       "network": {
-        "ipv4PrefixCount": 92,
+        "ipv4PrefixCount": 93,
         "ipv6PrefixCount": 95,
         "networkBorderGroups": [
           "il-central-1"
@@ -23892,7 +23892,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "us-east-1",
       "network": {
-        "ipv4PrefixCount": 1521,
+        "ipv4PrefixCount": 1522,
         "ipv6PrefixCount": 642,
         "networkBorderGroups": [
           "us-east-1",
@@ -29255,7 +29255,7 @@
       "websiteDomainDualstack": "aws.com"
     }
   },
-  "retrievedAt": "2026-12-15T13:56:54Z",
+  "retrievedAt": "2026-12-16T08:34:46Z",
   "schemaVersion": 1,
   "sources": [
     {
@@ -29276,10 +29276,10 @@
       "version": "20251113063700"
     },
     {
-      "createdAt": "2026-12-15-11-37-05",
+      "createdAt": "2026-12-16-05-47-05",
       "kind": "aws-ip-ranges",
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
-      "version": "1797334625"
+      "version": "1797400025"
     }
   ]
 }

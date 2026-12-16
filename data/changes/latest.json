@@ -4,12 +4,14 @@
   "changed": true,
   "changedPartitions": [],
   "changedRegions": [
-    "ap-southeast-1",
-    "eusc-de-east-1",
-    "us-east-2",
-    "us-south-1"
+    "ap-south-2",
+    "ap-southeast-3",
+    "eu-central-1",
+    "eu-west-1",
+    "il-central-1",
+    "us-east-1"
   ],
   "removedPartitions": [],
   "removedRegions": [],
-  "retrievedAt": "2026-12-15T13:56:54Z"
+  "retrievedAt": "2026-12-16T08:34:46Z"
 }
