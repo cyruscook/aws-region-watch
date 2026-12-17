@@ -8019,7 +8019,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ap-southeast-3",
       "network": {
-        "ipv4PrefixCount": 115,
+        "ipv4PrefixCount": 117,
         "ipv6PrefixCount": 96,
         "networkBorderGroups": [
           "ap-southeast-3"
@@ -9357,7 +9357,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "ap-southeast-5",
       "network": {
-        "ipv4PrefixCount": 89,
+        "ipv4PrefixCount": 90,
         "ipv6PrefixCount": 91,
         "networkBorderGroups": [
           "ap-southeast-5"
@@ -23900,7 +23900,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "us-east-1",
       "network": {
-        "ipv4PrefixCount": 1522,
+        "ipv4PrefixCount": 1523,
         "ipv6PrefixCount": 642,
         "networkBorderGroups": [
           "us-east-1",
@@ -24864,7 +24864,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "us-east-2",
       "network": {
-        "ipv4PrefixCount": 573,
+        "ipv4PrefixCount": 571,
         "ipv6PrefixCount": 298,
         "networkBorderGroups": [
           "us-east-2",
@@ -29263,7 +29263,7 @@
       "websiteDomainDualstack": "aws.com"
     }
   },
-  "retrievedAt": "2026-12-17T13:07:14Z",
+  "retrievedAt": "2026-12-17T22:06:02Z",
   "schemaVersion": 1,
   "sources": [
     {
@@ -29284,10 +29284,10 @@
       "version": "20251113063700"
     },
     {
-      "createdAt": "2026-12-17-10-07-05",
+      "createdAt": "2026-12-17-19-17-05",
       "kind": "aws-ip-ranges",
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
-      "version": "1797502025"
+      "version": "1797535025"
     }
   ]
 }
