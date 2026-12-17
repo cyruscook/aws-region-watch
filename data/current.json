@@ -10102,7 +10102,7 @@
       },
       "partition": "aws",
       "regionLongName": "Asia Pacific (New Zealand)",
-      "serviceCount": 126,
+      "serviceCount": 127,
       "services": [
         {
           "name": "AD Connector",
@@ -10271,6 +10271,10 @@
         {
           "name": "AWS Parallel Computing Service (PCS)",
           "url": "https://aws.amazon.com/pcs/"
+        },
+        {
+          "name": "AWS Payment Cryptography",
+          "url": "https://aws.amazon.com/payment-cryptography/"
         },
         {
           "name": "AWS Private Certificate Authority",
@@ -23508,7 +23512,7 @@
       },
       "partition": "aws",
       "regionLongName": "South America (Chile)",
-      "serviceCount": 77,
+      "serviceCount": 78,
       "services": [
         {
           "name": "AWS AppConfig",
@@ -23569,6 +23573,10 @@
         {
           "name": "AWS Global Accelerator",
           "url": "https://aws.amazon.com/global-accelerator"
+        },
+        {
+          "name": "AWS IAM Identity Center",
+          "url": "https://aws.amazon.com/iam/identity-center/"
         },
         {
           "name": "AWS Identity and Access Management (IAM)",
@@ -27531,7 +27539,7 @@
       "developmentDomain": "aws-dev.amazon.com",
       "id": "us-south-1",
       "network": {
-        "ipv4PrefixCount": 72,
+        "ipv4PrefixCount": 76,
         "ipv6PrefixCount": 94,
         "networkBorderGroups": [
           "us-south-1"
@@ -29255,7 +29263,7 @@
       "websiteDomainDualstack": "aws.com"
     }
   },
-  "retrievedAt": "2026-12-16T21:04:47Z",
+  "retrievedAt": "2026-12-17T05:53:23Z",
   "schemaVersion": 1,
   "sources": [
     {
@@ -29276,10 +29284,10 @@
       "version": "20251113063700"
     },
     {
-      "createdAt": "2026-12-16-19-17-05",
+      "createdAt": "2026-12-17-03-07-05",
       "kind": "aws-ip-ranges",
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
-      "version": "1797448625"
+      "version": "1797476825"
     }
   ]
 }
