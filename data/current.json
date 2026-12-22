@@ -25765,7 +25765,7 @@
       },
       "partition": "aws-us-gov",
       "regionLongName": "AWS GovCloud (US-East)",
-      "serviceCount": 149,
+      "serviceCount": 151,
       "services": [
         {
           "name": "AD Connector",
@@ -25942,6 +25942,10 @@
         {
           "name": "AWS Network Firewall",
           "url": "https://aws.amazon.com/network-firewall/"
+        },
+        {
+          "name": "AWS Network Security Manager",
+          "url": "https://aws.amazon.com/network-security-manager/"
         },
         {
           "name": "AWS Organizations",
@@ -26212,6 +26216,10 @@
           "url": "https://aws.amazon.com/msk/"
         },
         {
+          "name": "Amazon Managed Workflows for Apache Airflow (MWAA)",
+          "url": "https://aws.amazon.com/managed-workflows-for-apache-airflow/"
+        },
+        {
           "name": "Amazon MemoryDB",
           "url": "https://aws.amazon.com/memorydb"
         },
@@ -26462,7 +26470,7 @@
       },
       "partition": "aws-us-gov",
       "regionLongName": "AWS GovCloud (US-West)",
-      "serviceCount": 163,
+      "serviceCount": 165,
       "services": [
         {
           "name": "AD Connector",
@@ -26651,6 +26659,10 @@
         {
           "name": "AWS Network Firewall",
           "url": "https://aws.amazon.com/network-firewall/"
+        },
+        {
+          "name": "AWS Network Security Manager",
+          "url": "https://aws.amazon.com/network-security-manager/"
         },
         {
           "name": "AWS Organizations",
@@ -26955,6 +26967,10 @@
         {
           "name": "Amazon Managed Streaming for Apache Kafka (MSK)",
           "url": "https://aws.amazon.com/msk/"
+        },
+        {
+          "name": "Amazon Managed Workflows for Apache Airflow (MWAA)",
+          "url": "https://aws.amazon.com/managed-workflows-for-apache-airflow/"
         },
         {
           "name": "Amazon MemoryDB",
@@ -29263,7 +29279,7 @@
       "websiteDomainDualstack": "aws.com"
     }
   },
-  "retrievedAt": "2026-12-20T12:18:34Z",
+  "retrievedAt": "2026-12-22T00:37:10Z",
   "schemaVersion": 1,
   "sources": [
     {
@@ -29284,10 +29300,10 @@
       "version": "20251113063700"
     },
     {
-      "createdAt": "2026-12-20-09-27-05",
+      "createdAt": "2026-12-21-17-57-06",
       "kind": "aws-ip-ranges",
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
-      "version": "1797758825"
+      "version": "1797875826"
     }
   ]
 }
