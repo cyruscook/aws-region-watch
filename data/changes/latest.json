@@ -4,10 +4,9 @@
   "changed": true,
   "changedPartitions": [],
   "changedRegions": [
-    "us-gov-east-1",
-    "us-gov-west-1"
+    "ap-southeast-3"
   ],
   "removedPartitions": [],
   "removedRegions": [],
-  "retrievedAt": "2026-12-22T00:37:10Z"
+  "retrievedAt": "2026-12-22T14:03:00Z"
 }
