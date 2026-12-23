@@ -1680,7 +1680,7 @@
       },
       "partition": "aws",
       "regionLongName": "Asia Pacific (Taipei)",
-      "serviceCount": 121,
+      "serviceCount": 122,
       "services": [
         {
           "name": "AD Connector",
@@ -1881,6 +1881,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -4759,7 +4763,7 @@
       },
       "partition": "aws",
       "regionLongName": "Asia Pacific (Mumbai)",
-      "serviceCount": 185,
+      "serviceCount": 186,
       "services": [
         {
           "name": "AD Connector",
@@ -5152,6 +5156,10 @@
         {
           "name": "Amazon Bedrock AgentCore",
           "url": "https://aws.amazon.com/bedrock/agentcore/"
+        },
+        {
+          "name": "Amazon Bedrock AgentCore Registry",
+          "url": "https://docs.aws.amazon.com/agent-registry/"
         },
         {
           "name": "Amazon Chime SDK",
@@ -6299,7 +6307,7 @@
       },
       "partition": "aws",
       "regionLongName": "Asia Pacific (Singapore)",
-      "serviceCount": 192,
+      "serviceCount": 193,
       "services": [
         {
           "name": "AD Connector",
@@ -6708,6 +6716,10 @@
         {
           "name": "Amazon Bedrock AgentCore",
           "url": "https://aws.amazon.com/bedrock/agentcore/"
+        },
+        {
+          "name": "Amazon Bedrock AgentCore Registry",
+          "url": "https://docs.aws.amazon.com/agent-registry/"
         },
         {
           "name": "Amazon Chime SDK",
@@ -8052,7 +8064,7 @@
       },
       "partition": "aws",
       "regionLongName": "Asia Pacific (Jakarta)",
-      "serviceCount": 141,
+      "serviceCount": 142,
       "services": [
         {
           "name": "AD Connector",
@@ -8301,6 +8313,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -8721,7 +8737,7 @@
       },
       "partition": "aws",
       "regionLongName": "Asia Pacific (Melbourne)",
-      "serviceCount": 141,
+      "serviceCount": 142,
       "services": [
         {
           "name": "AD Connector",
@@ -8982,6 +8998,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -12210,7 +12230,7 @@
       },
       "partition": "aws",
       "regionLongName": "Canada West (Calgary)",
-      "serviceCount": 133,
+      "serviceCount": 134,
       "services": [
         {
           "name": "AD Connector",
@@ -12435,6 +12455,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -13926,7 +13950,7 @@
       },
       "partition": "aws",
       "regionLongName": "Europe (Zurich)",
-      "serviceCount": 143,
+      "serviceCount": 144,
       "services": [
         {
           "name": "AD Connector",
@@ -14175,6 +14199,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -15462,7 +15490,7 @@
       },
       "partition": "aws",
       "regionLongName": "Europe (Milan)",
-      "serviceCount": 154,
+      "serviceCount": 155,
       "services": [
         {
           "name": "AD Connector",
@@ -15743,6 +15771,10 @@
         {
           "name": "AWS Systems Manager",
           "url": "https://aws.amazon.com/systems-manager"
+        },
+        {
+          "name": "AWS Systems Manager Cloud Extensions ",
+          "url": "https://aws.amazon.com/systems-manager/cloudextensions/"
         },
         {
           "name": "AWS Transfer Family",
@@ -22766,7 +22798,7 @@
       },
       "partition": "aws",
       "regionLongName": "South America (Sao Paulo)",
-      "serviceCount": 173,
+      "serviceCount": 174,
       "services": [
         {
           "name": "AD Connector",
@@ -23139,6 +23171,10 @@
         {
           "name": "Amazon Bedrock AgentCore",
           "url": "https://aws.amazon.com/bedrock/agentcore/"
+        },
+        {
+          "name": "Amazon Bedrock AgentCore Registry",
+          "url": "https://docs.aws.amazon.com/agent-registry/"
         },
         {
           "name": "Amazon Chime SDK",
@@ -29279,7 +29315,7 @@
       "websiteDomainDualstack": "aws.com"
     }
   },
-  "retrievedAt": "2026-12-22T23:08:10Z",
+  "retrievedAt": "2026-12-23T06:01:39Z",
   "schemaVersion": 1,
   "sources": [
     {
@@ -29300,10 +29336,10 @@
       "version": "20251113063700"
     },
     {
-      "createdAt": "2026-12-22-19-47-05",
+      "createdAt": "2026-12-23-03-07-05",
       "kind": "aws-ip-ranges",
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
-      "version": "1797968825"
+      "version": "1797995225"
     }
   ]
 }
